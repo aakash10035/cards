@@ -1,0 +1,247 @@
+
+    .box {
+    
+      display: flex;
+      justify-content: center;
+      gap: 30px; 
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+    #bgToggle:checked ~ .box {
+      background-color: gold;
+    }
+    input[type="checkbox"] {
+    transform: scale(2); /* Make checkbox 1.8 times bigger */
+    margin-right: 10px; 
+    margin-top: 20px;   /* Add some space between checkbox and text */
+}
+
+    .card {
+      width: 300px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      text-align: center;
+      background-color: skyblue;
+      padding: 15px;
+    }
+    .card h1 {
+      color: yellow;
+      font-size: 22px;
+      margin-bottom: 10px;
+      background-color: black;
+      padding: 5px;
+      border-radius: 5px;
+    }
+    .card p {
+      font-size: 16px;
+      color: #222;
+    }
+    .card class p.highlight {
+      color: blue;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    button {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      font-size: 16px;
+      margin-top: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    
+
+    .card1 {
+      width: 300px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      text-align: center;
+      background-color: blueviolet;
+      padding: 15px;
+    }
+    .card1 h1 {
+      color: black;
+      font-size: 22px;
+      margin-bottom: 10px;
+      background-color: greenyellow;
+      padding: 1px;
+      border-radius: 50px;
+    }
+    .card1 p {
+      font-size: 16px;
+      color: white;
+    }
+    .card1 button:hover{
+      background-color: green;
+      color: white;
+     
+    }
+    .card2 {
+      width: 300px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      text-align: center;
+      background-color: red;
+      padding: 15px;
+    }
+    .card2 h1 {
+      color: white;
+      font-size: 22px;
+      margin-bottom: 10px;
+      background-color: black;
+      padding: 5px;
+      border-radius: 5px;
+    }
+    .card2 p {
+      font-size: 16px;
+      color: #222;
+    }
+    .card2 button {
+      background-color: blue;
+      color: white;
+      
+      padding: 8px 12px;
+      font-size: 18px;
+      margin-top: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .card2 button:hover {
+      background-color: darkgreen;
+      color: white;
+    }
+    .card3 {
+      width: 300px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      background-color: green;
+      padding: 15px;
+    }
+    h1 {
+      color: white;
+      font-size: 22px;
+      margin-bottom: 10px;
+      background-color: black;
+      padding: 5px;
+      border-radius: 5px;
+    }
+    p {
+      font-size: 16px;
+      color:white;
+    }
+    .highlight {
+      color: orangered;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    button {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      font-size: 16px;
+      margin-top: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: darkblue;
+      color: white;
+    }
+    .card4 {
+      width: 300px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      text-align: center;
+      background-color: yellow;
+      padding: 15px;
+    }
+    .card4 h1 {
+      color: black;
+      font-size: 22px;
+      margin-bottom: 10px;
+      background-color: greenyellow;
+      padding: 1px;
+      border-radius: 50px;
+    }
+    .card4 p {
+      font-size: 16px;
+      color: black;
+    }
+    .card4 button {
+      background-color: blue;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      font-size: 18px;
+      margin-top: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .card4 button:hover {
+      background-color: darkgreen;
+      color: white;
+    } 
+    .card5 {
+      width: 300px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      text-align: center;
+      background-color: lightcoral;
+      padding: 15px;
+    }
+    .card5 h1 {
+      color: black;
+      font-size: 22px;
+      margin-bottom: 10px;
+      background-color: greenyellow;
+      padding: 1px;
+      border-radius: 50px;
+    }
+    .card5 p {
+      font-size: 16px;
+      color: black;
+    }
+    .card5 button {
+      background-color: blue;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      font-size: 18px;
+      margin-top: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .card5 button:hover {
+      background-color: darkgreen;
+      color: white;
+    }
+    .card6 {
+      width: 300px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      text-align: center;
+      background-color: lightgreen;
+      padding: 15px;
+    }
+    .card6 h1 {
+      color: black;
+      font-size: 22px;
+      margin-bottom: 10px;
+      background-color: greenyellow;
+      padding: 1px;
+      border-radius: 50px;
+    }
+    .card6 p {
+      font-size: 16px;
+      color: black;
+    }
+
+    
+    
+    
+ 
